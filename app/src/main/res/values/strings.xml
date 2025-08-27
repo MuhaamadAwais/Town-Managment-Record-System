@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Town Managment</string>
+    <string name="select_assigned_area">Select Assigned Area</string>
+    <string name="select_duty_shift">Select Duty Shift</string>
+    <string name="select_duty_hour">Select Duty Hour</string>
+
+</resources>

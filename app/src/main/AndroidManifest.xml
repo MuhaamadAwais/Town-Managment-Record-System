@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TownManagment">
+        <activity
+            android:name=".Revenue"
+            android:exported="false" />
+        <activity
+            android:name=".addCallSupporter"
+            android:exported="false" />
+        <activity
+            android:name=".callsupporter"
+            android:exported="false" />
+        <activity
+            android:name=".AddManagmentStaff"
+            android:exported="false" />
+        <activity
+            android:name=".Managment"
+            android:exported="false" />
+        <activity
+            android:name=".managment"
+            android:exported="false" />
+        <activity
+            android:name=".AddTechiniaclStaff"
+            android:exported="false" />
+        <activity
+            android:name=".techincalStaff"
+            android:exported="false" />
+        <activity
+            android:name=".AddSecrity"
+            android:exported="false" />
+        <activity
+            android:name=".securtiy"
+            android:exported="false" />
+        <activity
+            android:name=".AddManagement"
+            android:exported="false" />
+        <activity
+            android:name=".management"
+            android:exported="false" />
+        <activity
+            android:name=".AddTechincal"
+            android:exported="false" />
+        <activity
+            android:name=".techincal"
+            android:exported="false" />
+        <activity
+            android:name=".AddSecurity"
+            android:exported="false" />
+        <activity
+            android:name=".securityModel"
+            android:exported="false" />
+        <activity
+            android:name=".buyerAddFlat"
+            android:exported="false" />
+        <activity
+            android:name=".buyerFlat"
+            android:exported="false" />
+        <activity
+            android:name=".buyerAddShop"
+            android:exported="false" />
+        <activity
+            android:name=".buyerShop"
+            android:exported="false" />
+        <activity
+            android:name=".buyerAddPlot"
+            android:exported="false" />
+        <activity
+            android:name=".buyerPlot"
+            android:exported="false" />
+        <activity
+            android:name=".buyerItems"
+            android:exported="false" />
+        <activity
+            android:name=".SelllerItems"
+            android:exported="false" />
+        <activity
+            android:name=".AddStaff"
+            android:exported="false" />
+        <activity
+            android:name=".staff"
+            android:exported="false" />
+        <activity
+            android:name=".purchaseAddhome"
+            android:exported="false" />
+        <activity
+            android:name=".purchaseHome"
+            android:exported="false" />
+        <activity
+            android:name=".AddDealer"
+            android:exported="false" />
+        <activity
+            android:name=".dealer"
+            android:exported="false" />
+        <activity
+            android:name=".AddFlat"
+            android:exported="false" />
+        <activity
+            android:name=".flat"
+            android:exported="false" />
+        <activity
+            android:name=".ImageViewActivity"
+            android:exported="false" />
+        <activity
+            android:name=".homeModel"
+            android:exported="false" />
+        <activity
+            android:name=".Addshop"
+            android:exported="false" />
+        <activity
+            android:name=".AddPlots"
+            android:exported="false" />
+        <activity
+            android:name=".Addhome"
+            android:exported="false" />
+        <activity
+            android:name=".shop"
+            android:exported="false" />
+        <activity
+            android:name=".plot"
+            android:exported="false" />
+        <activity
+            android:name=".home"
+            android:exported="false" />
+        <activity
+            android:name=".AddTown"
+            android:exported="false" />
+        <activity
+            android:name=".Towns"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

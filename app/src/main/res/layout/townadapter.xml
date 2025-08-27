@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="190dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView
+        android:backgroundTint="@color/soft_blue"
+        android:id="@+id/cv_towncard"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        android:layout_marginTop="20dp"
+        android:layout_marginLeft="20dp"
+        app:cardCornerRadius="20sp"
+        android:layout_width="320dp"
+        android:layout_height="150dp">
+        <TextView
+            android:id="@+id/tv_townName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Town Name"
+            android:textStyle="bold"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:textSize="25sp"/>
+        <TextView
+            android:id="@+id/tv_townLocation"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Location"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="60dp"
+            android:textSize="15sp"/>
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_marginTop="90dp"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content">
+            <TextView
+                android:layout_marginLeft="20dp"
+                android:textSize="20sp"
+                android:text="Plots :"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/tv_totalplot"
+                android:layout_marginLeft="10dp"
+                android:textSize="20sp"
+                android:text="200"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+<ImageView
+     android:id="@+id/iv_image"
+    android:layout_marginLeft="200dp"
+    android:layout_marginTop="20dp"
+    android:layout_width="100dp"
+    android:layout_height="100dp"/>
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
